@@ -67,6 +67,7 @@
   block-size: auto;
   aspect-ratio: 1;
   object-fit: cover;
+  object-position: right center;
 }
 
 .card__image_muted {
